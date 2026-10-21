@@ -1,5 +1,9 @@
-pardus-kde-desktop (2026.5.13) yirmibes; urgency=medium
+pardus-kde-desktop (2026.10.21) yirmibes; urgency=medium
 
+  [ Edip Hazuri ]
+  * Add GPLv3 License
+  * Add gitignore
+  * Add github deb package build workflow
   * Initial release
 
- -- Aliberk Sandıkçı <aliberk@asandikci.com>  Wed, 13 May 2026 04:36:57 +0300
+ -- Fatih Altun <fatih.altun@pardus.org.tr>  Wed, 21 Oct 2026 22:13:28 +0300
